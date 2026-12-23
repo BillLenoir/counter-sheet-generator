@@ -33,6 +33,7 @@ jspm_packages/
 /counters.svg
 /preview.png
 /out/
+CLAUDE.md
 !/.github/workflows/build.yml
 !/.github/workflows/self-mutation.yml
 !/.mergify.yml
