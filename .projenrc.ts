@@ -20,7 +20,7 @@ const project = new typescript.TypeScriptProject({
     },
   },
 
-  bin: { 'build-counters': 'lib/cli.js' },
+  bin: { 'build-counters': 'lib/index.js' },
 
   // Linting and formatting
   eslint: true,
@@ -45,7 +45,7 @@ const project = new typescript.TypeScriptProject({
 
 project.package.addField('type', 'module');
 
-project.addTask('sheet', { exec: 'tsx src/cli.ts', receiveArgs: true });
+project.addTask('sheet', { exec: 'tsx src/index.ts', receiveArgs: true });
 project.testTask.reset('vitest run');
 project.addTask('test:watch', { exec: 'vitest' });
 project.addTask('format', { exec: 'prettier --write .' });

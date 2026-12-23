@@ -1,7 +1,7 @@
 {
   "name": "counter-sheet-generator",
   "bin": {
-    "build-counters": "lib/cli.js"
+    "build-counters": "lib/index.js"
   },
   "scripts": {
     "build": "projen build",

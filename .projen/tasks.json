@@ -195,7 +195,7 @@
       "name": "sheet",
       "steps": [
         {
-          "exec": "tsx src/cli.ts",
+          "exec": "tsx src/index.ts",
           "receiveArgs": true
         }
       ]
